@@ -109,39 +109,30 @@ Rapid advances in quantum computing and autonomous artificial intelligence (AI) 
 ## Repository Structure
 
 ```text
-AfricaPostQuantumResearch/
-├── An Empirical Assessment of Africa's Post-Quantum Cryptography Readiness and Strategic Roadmap.pdf   # Final 29-page publication-ready PDF
-├── An Empirical Assessment of Africa's Post-Quantum Cryptography Readiness and Strategic Roadmap.docx  # Final formatted Word manuscript (Times New Roman 12pt)
-├── An_Empirical_Assessment_of_Africas_Post-Quantum_Cryptography_Readiness_and_Strategic_Roadmap.md     # Full Markdown manuscript
+An-Empirical-Assessment-of-Africa-s-Post-Quantum-Cryptography-Readiness-and-Strategic-Roadmap/
+├── An Empirical Assessment of Africa's Post-Quantum Cryptography Readiness and Strategic Roadmap.pdf   # Final 30-page publication-ready PDF
+├── README.md                                      # Research summary, findings and visualizations
+├── LICENSE                                        # Repository license
 ├── data/
 │   ├── africa_54_pqc_readiness_dataset.csv        # 54-country World Bank WDI/Findex + Couzens (2026) dataset
 │   └── global_benchmarks_worldbank.csv            # 6 global/regional World Bank benchmarks
 ├── results/
-│   ├── africa_54_analytical_dataset.csv           # Enriched analytical dataset with DCIRI scores & log transforms
+│   ├── africa_54_analytical_dataset.csv           # Enriched analytical dataset with DCIRI scores and log transforms
 │   ├── statistical_summary.json                   # Complete statistical test outputs (OLS, Kruskal-Wallis, concentration)
 │   ├── spearman_rho_matrix.csv                    # Pairwise Spearman rank correlation matrix
 │   ├── spearman_p_matrix.csv                      # Pairwise Spearman p-value matrix
 │   └── table1..table5_*.csv                       # Reproducible empirical tables
-├── figures/                                       # All 8 publication-grade 300 DPI Times New Roman figures
-├── scripts/
-│   ├── analyze_africa_pqc.py                      # Core statistical analysis & Figs. 1, 3, 4, 7
-│   ├── make_fig5.py                               # Effect size & OLS regression visualization (Fig. 5)
-│   ├── make_extra_figures.py                      # Concentration/Lorenz, Leapfrogging & Priority States (Figs. 2, 6, 8)
-│   └── build_research_article.py                  # Automated Markdown/DOCX builder & APA/style compliance auditor
-└── .agents/skills/                                # Installed scientific research, statistical & publishing skills
-```
-
----
-
-## Reproducing the Analysis and Manuscript
-
-Requires Python 3.11+ with `pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn` and `python-docx`.
-
-```bash
-python scripts/analyze_africa_pqc.py
-python scripts/make_fig5.py
-python scripts/make_extra_figures.py
-python scripts/build_research_article.py
+└── figures/                                       # All 10 publication-grade 300 DPI Times New Roman figures
+    ├── fig1_pqc_readiness_and_global_divide.png
+    ├── fig2_subregional_disparities.png
+    ├── fig3_spearman_correlation_matrix.png
+    ├── fig4_strategic_quadrant_exposure_vs_pqc.png
+    ├── fig5_effect_sizes_and_regression.png
+    ├── fig6_tls_concentration_and_lorenz.png
+    ├── fig7_strategic_leapfrogging_paradox.png
+    ├── fig8_high_exposure_priority_states.png
+    ├── fig9_global_pqc_timelines.png
+    └── fig10_energy_broadband_regression_scatter.png
 ```
 
 ---
