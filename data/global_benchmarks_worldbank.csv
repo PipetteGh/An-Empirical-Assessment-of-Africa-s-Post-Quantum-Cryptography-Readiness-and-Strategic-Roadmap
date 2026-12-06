@@ -1,0 +1,7 @@
+region_code,region_name,electricity_access_pct,electricity_access_pct_yr,internet_users_pct,internet_users_pct_yr,secure_servers_per_1m,secure_servers_per_1m_yr,mobile_subs_per_100,mobile_subs_per_100_yr,fixed_broadband_per_100,fixed_broadband_per_100_yr
+WLD,World,91.9265,2024,73.6,2025,16381.4712,2024,111.5,2025,20.11,2025
+NAC,North America,100,2024,95.6,2025,179608.3422,2024,112,2025,39.96,2025
+EUU,European Union,100,2024,,,74702.755,2024,123.6871,2022,38.6803,2022
+EAS,East Asia and Pacific,98.5598,2024,88.4,2025,5321.7437,2024,135.1,2025,36.46,2025
+SSF,Sub-Saharan Africa,55.1104,2024,35.7,2025,903.2035,2024,90.4,2025,1.12,2025
+MEA,Middle East and North Africa,96.7737,2024,63.7,2025,1178.5191,2024,107.1,2025,9.69,2025

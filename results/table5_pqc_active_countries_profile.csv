@@ -1,0 +1,9 @@
+iso3,country,subregion,pqc_readiness_tier,pqc_readiness_label,dciri_0_100,electricity_access_pct,internet_users_pct,secure_servers_per_1m,secure_servers_total,gdp_per_capita_usd,gdp_total_usd
+RWA,Rwanda,East Africa,3,Tier 3: Substantive Official Activity,34.50311532077935,72.0,31.7033,160.9784,2295,1123.7387,16372132990.2271
+ETH,Ethiopia,East Africa,3,Tier 3: Substantive Official Activity,20.603898133572788,56.6,21.9413,23.7317,3134,932.7294,126358758448.356
+TUN,Tunisia,North Africa,2,Tier 2: Structured Policy/Research,69.8878121838278,100.0,76.5,912.3483,11201,4656.6382,57502836548.0878
+KEN,Kenya,East Africa,2,Tier 2: Structured Policy/Research,45.0497847355701,77.0,34.9762,399.6956,22556,2362.8609,135941278878.815
+ZAF,South Africa,Southern Africa,1,Tier 1: Limited Credible Evidence,75.81914135341961,90.2,78.3576,16658.2387,1066247,6597.7145,427184325997.307
+MAR,Morocco,North Africa,1,Tier 1: Limited Credible Evidence,70.37547605363935,100.0,91.2,577.3194,21985,4672.4683,182374250612.28
+EGY,Egypt,North Africa,1,Tier 1: Limited Credible Evidence,57.945274423685184,100.0,74.6484,82.2048,9580,3085.8071,365254630179.737
+CMR,Cameroon,Central Africa,1,Tier 1: Limited Credible Evidence,36.40971643574924,72.0,46.2588,25.1685,733,1972.3816,58933453923.761

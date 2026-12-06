@@ -1,0 +1,6 @@
+subregion,n_countries,pqc_active_n,pqc_active_pct,elec_median,internet_median,servers_1m_median,mobile_median,broadband_median,gdp_pc_median,dciri_median
+North Africa,6,3,50.0,100.0,77.4,254.0,116.5,9.49,4664.6,64.5
+Southern Africa,9,1,11.1,60.6,51.8,90.0,94.2,1.94,3021.4,34.5
+West Africa,16,0,0.0,56.4,38.1,38.9,112.0,0.59,1304.1,30.5
+Central Africa,9,1,11.1,55.5,46.3,25.2,69.7,0.36,2514.7,29.3
+East Africa,14,3,21.4,56.0,29.6,38.7,79.3,0.49,1262.6,26.7

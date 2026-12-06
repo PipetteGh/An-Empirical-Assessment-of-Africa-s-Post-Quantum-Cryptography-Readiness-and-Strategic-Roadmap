@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Explicitly include requested directories
+!data/
+!data/**
+!figures/
+!figures/**
+!results/
+!results/**
+
+# Explicitly include requested root files
+!README.md
+!.gitignore
+!An Empirical Assessment of Africa's Post-Quantum Cryptography Readiness and Strategic Roadmap.pdf

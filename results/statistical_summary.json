@@ -1,0 +1,330 @@
+{
+  "total_secure_servers_africa": 1216430.0,
+  "zaf_secure_servers": 1066247.0,
+  "zaf_share_pct": 87.65,
+  "top5_servers_share_pct": 94.59,
+  "top5_servers_countries": [
+    {
+      "iso3": "ZAF",
+      "country": "South Africa",
+      "secure_servers_total": 1066247,
+      "secure_servers_per_1m": 16658.2387,
+      "pqc_readiness_tier": 1
+    },
+    {
+      "iso3": "NGA",
+      "country": "Nigeria",
+      "secure_servers_total": 22887,
+      "secure_servers_per_1m": 98.3628,
+      "pqc_readiness_tier": 0
+    },
+    {
+      "iso3": "KEN",
+      "country": "Kenya",
+      "secure_servers_total": 22556,
+      "secure_servers_per_1m": 399.6956,
+      "pqc_readiness_tier": 2
+    },
+    {
+      "iso3": "MAR",
+      "country": "Morocco",
+      "secure_servers_total": 21985,
+      "secure_servers_per_1m": 577.3194,
+      "pqc_readiness_tier": 1
+    },
+    {
+      "iso3": "SYC",
+      "country": "Seychelles",
+      "secure_servers_total": 16939,
+      "secure_servers_per_1m": 139583.3677,
+      "pqc_readiness_tier": 0
+    }
+  ],
+  "data_year_ranges": {
+    "electricity_access_pct": "2024-2024 (median 2024)",
+    "internet_users_pct": "2019-2024 (median 2024)",
+    "secure_servers_per_1m": "2024-2024 (median 2024)",
+    "mobile_subs_per_100": "2022-2024 (median 2024)",
+    "fixed_broadband_per_100": "2021-2024 (median 2024)",
+    "gdp_per_capita_usd": "2025-2025 (median 2025)",
+    "financial_account_pct": "2017-2024 (median 2024)"
+  },
+  "kruskal_wallis_subregion": {
+    "electricity_access_pct": {
+      "H": 10.048,
+      "p": 0.039632,
+      "epsilon_sq": 0.123
+    },
+    "internet_users_pct": {
+      "H": 14.279,
+      "p": 0.006455,
+      "epsilon_sq": 0.214
+    },
+    "secure_servers_per_1m": {
+      "H": 10.876,
+      "p": 0.027991,
+      "epsilon_sq": 0.14
+    },
+    "mobile_subs_per_100": {
+      "H": 7.701,
+      "p": 0.10316,
+      "epsilon_sq": 0.076
+    },
+    "fixed_broadband_per_100": {
+      "H": 7.541,
+      "p": 0.109935,
+      "epsilon_sq": 0.072
+    },
+    "gdp_per_capita_usd": {
+      "H": 5.433,
+      "p": 0.245658,
+      "epsilon_sq": 0.03
+    },
+    "financial_account_pct": {
+      "H": 8.568,
+      "p": 0.072854,
+      "epsilon_sq": 0.12
+    },
+    "dciri_0_100": {
+      "H": 7.828,
+      "p": 0.098104,
+      "epsilon_sq": 0.078
+    },
+    "pqc_readiness_tier": {
+      "H": 8.918,
+      "p": 0.063172,
+      "epsilon_sq": 0.1
+    }
+  },
+  "ols_crypto_density": {
+    "n": 51,
+    "r_squared": 0.683,
+    "adj_r_squared": 0.6554,
+    "f_stat": 24.772,
+    "f_pvalue": 5.607457414551895e-11,
+    "coeffs": {
+      "const": -0.4594,
+      "electricity_access_pct": 0.0061,
+      "internet_users_pct": 0.0064,
+      "log10_gdp_per_capita": 0.4355,
+      "fixed_broadband_per_100": 0.0532
+    },
+    "pvalues": {
+      "const": 0.669873,
+      "electricity_access_pct": 0.289666,
+      "internet_users_pct": 0.399388,
+      "log10_gdp_per_capita": 0.282115,
+      "fixed_broadband_per_100": 0.001421
+    },
+    "std_betas": {
+      "electricity_access_pct": 0.1757,
+      "internet_users_pct": 0.1665,
+      "log10_gdp_per_capita": 0.1991,
+      "fixed_broadband_per_100": 0.3887
+    },
+    "vifs": {
+      "electricity_access_pct": 3.905,
+      "internet_users_pct": 5.56,
+      "log10_gdp_per_capita": 4.853,
+      "fixed_broadband_per_100": 1.901
+    }
+  },
+  "top10_high_exposure_zero_pqc": [
+    {
+      "iso3": "DZA",
+      "country": "Algeria",
+      "subregion": "North Africa",
+      "dciri_0_100": 63.32349021681014,
+      "secure_servers_total": 5587,
+      "secure_servers_per_1m": 119.3439,
+      "electricity_access_pct": 100.0,
+      "internet_users_pct": 77.4178,
+      "gdp_total_usd": 287031225987.736
+    },
+    {
+      "iso3": "NGA",
+      "country": "Nigeria",
+      "subregion": "West Africa",
+      "dciri_0_100": 30.013189300169998,
+      "secure_servers_total": 22887,
+      "secure_servers_per_1m": 98.3628,
+      "electricity_access_pct": 62.5,
+      "internet_users_pct": 41.2114,
+      "gdp_total_usd": 290794361542.112
+    },
+    {
+      "iso3": "SYC",
+      "country": "Seychelles",
+      "subregion": "East Africa",
+      "dciri_0_100": 100.0,
+      "secure_servers_total": 16939,
+      "secure_servers_per_1m": 139583.3677,
+      "electricity_access_pct": 100.0,
+      "internet_users_pct": 87.818,
+      "gdp_total_usd": 2387022853.4858
+    },
+    {
+      "iso3": "MUS",
+      "country": "Mauritius",
+      "subregion": "East Africa",
+      "dciri_0_100": 89.59860790010356,
+      "secure_servers_total": 2688,
+      "secure_servers_per_1m": 2157.6861,
+      "electricity_access_pct": 100.0,
+      "internet_users_pct": 73.3079,
+      "gdp_total_usd": 16157804491.7614
+    },
+    {
+      "iso3": "LBY",
+      "country": "Libya",
+      "subregion": "North Africa",
+      "dciri_0_100": 65.73597804985533,
+      "secure_servers_total": 2868,
+      "secure_servers_per_1m": 388.564,
+      "electricity_access_pct": 77.4,
+      "internet_users_pct": 81.9545,
+      "gdp_total_usd": 48098909613.6316
+    },
+    {
+      "iso3": "GHA",
+      "country": "Ghana",
+      "subregion": "West Africa",
+      "dciri_0_100": 47.4387399658526,
+      "secure_servers_total": 1684,
+      "secure_servers_per_1m": 48.9145,
+      "electricity_access_pct": 91.9,
+      "internet_users_pct": 72.1757,
+      "gdp_total_usd": 114209905278.717
+    },
+    {
+      "iso3": "CIV",
+      "country": "Cote dIvoire",
+      "subregion": "West Africa",
+      "dciri_0_100": 47.4403714748133,
+      "secure_servers_total": 1940,
+      "secure_servers_per_1m": 60.7499,
+      "electricity_access_pct": 72.9,
+      "internet_users_pct": 41.4322,
+      "gdp_total_usd": 99773555666.1988
+    },
+    {
+      "iso3": "TZA",
+      "country": "Tanzania",
+      "subregion": "East Africa",
+      "dciri_0_100": 31.75999248366352,
+      "secure_servers_total": 3593,
+      "secure_servers_per_1m": 52.4065,
+      "electricity_access_pct": 52.4,
+      "internet_users_pct": 31.1621,
+      "gdp_total_usd": 90143496090.4411
+    },
+    {
+      "iso3": "BWA",
+      "country": "Botswana",
+      "subregion": "Southern Africa",
+      "dciri_0_100": 59.862500432461076,
+      "secure_servers_total": 1188,
+      "secure_servers_per_1m": 471.2156,
+      "electricity_access_pct": 80.2,
+      "internet_users_pct": 57.4595,
+      "gdp_total_usd": 19928479839.4476
+    },
+    {
+      "iso3": "AGO",
+      "country": "Angola",
+      "subregion": "Central Africa",
+      "dciri_0_100": 26.79683651436207,
+      "secure_servers_total": 1838,
+      "secure_servers_per_1m": 48.5142,
+      "electricity_access_pct": 55.5,
+      "internet_users_pct": 40.7048,
+      "gdp_total_usd": 122174889423.635
+    }
+  ],
+  "global_benchmarks": [
+    {
+      "region_code": "WLD",
+      "region_name": "World",
+      "electricity_access_pct": 91.9265,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": 73.6,
+      "internet_users_pct_yr": 2025.0,
+      "secure_servers_per_1m": 16381.4712,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 111.5,
+      "mobile_subs_per_100_yr": 2025,
+      "fixed_broadband_per_100": 20.11,
+      "fixed_broadband_per_100_yr": 2025
+    },
+    {
+      "region_code": "NAC",
+      "region_name": "North America",
+      "electricity_access_pct": 100.0,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": 95.6,
+      "internet_users_pct_yr": 2025.0,
+      "secure_servers_per_1m": 179608.3422,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 112.0,
+      "mobile_subs_per_100_yr": 2025,
+      "fixed_broadband_per_100": 39.96,
+      "fixed_broadband_per_100_yr": 2025
+    },
+    {
+      "region_code": "EUU",
+      "region_name": "European Union",
+      "electricity_access_pct": 100.0,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": NaN,
+      "internet_users_pct_yr": NaN,
+      "secure_servers_per_1m": 74702.755,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 123.6871,
+      "mobile_subs_per_100_yr": 2022,
+      "fixed_broadband_per_100": 38.6803,
+      "fixed_broadband_per_100_yr": 2022
+    },
+    {
+      "region_code": "EAS",
+      "region_name": "East Asia and Pacific",
+      "electricity_access_pct": 98.5598,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": 88.4,
+      "internet_users_pct_yr": 2025.0,
+      "secure_servers_per_1m": 5321.7437,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 135.1,
+      "mobile_subs_per_100_yr": 2025,
+      "fixed_broadband_per_100": 36.46,
+      "fixed_broadband_per_100_yr": 2025
+    },
+    {
+      "region_code": "SSF",
+      "region_name": "Sub-Saharan Africa",
+      "electricity_access_pct": 55.1104,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": 35.7,
+      "internet_users_pct_yr": 2025.0,
+      "secure_servers_per_1m": 903.2035,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 90.4,
+      "mobile_subs_per_100_yr": 2025,
+      "fixed_broadband_per_100": 1.12,
+      "fixed_broadband_per_100_yr": 2025
+    },
+    {
+      "region_code": "MEA",
+      "region_name": "Middle East and North Africa",
+      "electricity_access_pct": 96.7737,
+      "electricity_access_pct_yr": 2024,
+      "internet_users_pct": 63.7,
+      "internet_users_pct_yr": 2025.0,
+      "secure_servers_per_1m": 1178.5191,
+      "secure_servers_per_1m_yr": 2024,
+      "mobile_subs_per_100": 107.1,
+      "mobile_subs_per_100_yr": 2025,
+      "fixed_broadband_per_100": 9.69,
+      "fixed_broadband_per_100_yr": 2025
+    }
+  ]
+}
