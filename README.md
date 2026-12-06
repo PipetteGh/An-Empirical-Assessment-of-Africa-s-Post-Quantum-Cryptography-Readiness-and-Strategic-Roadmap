@@ -142,3 +142,54 @@ An-Empirical-Assessment-of-Africa-s-Post-Quantum-Cryptography-Readiness-and-Stra
 ```text
 Borngreat-Mensah, P. (2026). An empirical assessment of Africa's post-quantum cryptography readiness and strategic roadmap.
 ```
+
+---
+
+## References (APA 7th Edition)
+
+- Ali, A. B., & Mugigayi, F. (2026). Cyber resilience in Africa's industrial IoT: An empirical assessment of infrastructure predictors of AI governance readiness. IEEE ISADES, 1-11. https://doi.org/10.1109/isades69945.2026.11608195
+- American Hospital Association (AHA). (2024). Change Healthcare cyberattack updates and impact assessment. American Hospital Association. https://www.aha.org/
+- Anthropic, Amazon Web Services, Apple, Cloudflare, Google, Microsoft, OpenAI, & Oracle. (2026). Joint industry statement supporting accelerated transition to NIST-standardized post-quantum cryptography. https://www.anthropic.com/
+- Asiimwe, H. (2026). African digital sovereignty, cross-border cybercrime and the future of networked governance. IGI Global, 265-290. https://doi.org/10.4018/979-8-2600-0288-9.ch009
+- Baradziej, S. (2026). Harvest Now, Decrypt Later as a cross-sector threat: A scoping review of data-confidentiality lifetimes against post-quantum migration readiness. International Journal of Computational Intelligence Systems. https://doi.org/10.1007/s44196-026-01526-2
+- Besigomwe, K. (2025). Enhancing the Uganda Revenue Authority's financial auditing systems through quantum computing: Securing and verifying transactions in a post-quantum world. Zenodo. https://doi.org/10.5281/zenodo.18166266
+- Center for Strategic and International Studies (CSIS). (2026). Significant cyber incidents: Salt Typhoon telecommunications espionage and autonomous AI offensive threats (2024-2026). CSIS. https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+- Chuma, K. G. (2026). Post-quantum cryptography for securing electronic health records in the South African public healthcare system. Journal of Information Systems and Informatics, 8(1), 1241-1263. https://doi.org/10.63158/journalisi.v8i1.1423
+- Cloudflare. (2026). Project Quantum Leap: Cloudflare will be fully post-quantum in 2027. Cloudflare Blog. https://blog.cloudflare.com/project-quantum-leap
+- Couzens, B. (2026). Africa's post-quantum readiness 2026: A 54-country empirical assessment. Zenodo. https://doi.org/10.5281/zenodo.21770200
+- Dada, K. S. J. (2026). Quantum computing, blockchain technology and its future impact on library encryption standards in Nigerian libraries. Journal of Computer and Artificial Intelligence (JoCAI). https://talenta.usu.ac.id/JoCAI/article/view/24708
+- Demir, E. D., Bilgin, B., & Onbasli, M. C. (2025). Performance analysis and industry deployment of post-quantum cryptography algorithms. arXiv. https://doi.org/10.48550/arxiv.2503.12952
+- Erol, V. (2025). The strategic imperative of quantum readiness: A comprehensive review of post-quantum cryptography. Preprints. https://doi.org/10.20944/preprints202509.1720.v1
+- European Commission. (2025). A coordinated implementation roadmap for the transition to post-quantum cryptography. NIS Cooperation Group, European Union. https://digital-strategy.ec.europa.eu/
+- Ghayad, Y. (2026). Harvest Now, Decrypt Later: A time-dependent threat model and migration framework for post-quantum cryptography. Zenodo. https://doi.org/10.5281/zenodo.20261942
+- Google. (2026). Advancing our transition to post-quantum cryptography across Google Cloud, Cloud KMS and Chrome. Google Security Blog. https://security.googleblog.com/
+- GSMA. (2026). The state of the industry report on mobile money 2026. GSMA. https://www.gsma.com/sotir/
+- Gullu, M., & Sogut, E. (2026). Post-quantum cryptography migration in communication networks: A systematic review of protocol integration, performance trade-offs and transition readiness. Electronics, 15(20), 4652. https://doi.org/10.3390/electronics15204652
+- Harris, A., Goodman, S. E., & Traynor, P. (2013). Privacy and security concerns associated with mobile money applications in Africa. Washington Journal of Law, Technology & Arts, 8(3), 245-263.
+- Hussain, M. A. (2024). Cybersecurity in the era of quantum computing: Preparing for post-quantum threats. Nanotechnology Perceptions, 616-629. https://doi.org/10.62441/nano-ntp.vi.3555
+- IBM. (2026). IBM Quantum Safe: Three-wave post-quantum cryptography transition schedule and automated CBOM discovery. IBM Research. https://www.ibm.com/quantum/quantum-safe
+- Idim, A. N. (2025). Development and implementation of a quantum-resistant cryptographic agility framework using CRYSTALS-Kyber and blockchain-based key exchange for financial infrastructure security. Asian Journal of Advanced Research and Reports, 19(7), 121-141. https://doi.org/10.9734/ajarr/2025/v19i71086
+- International Telecommunication Union (ITU). (2024). Global Cybersecurity Index 2024 (5th ed.): Measuring commitment to cybersecurity. International Telecommunication Union. https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx
+- INTERPOL. (2025). Africa cyberthreat assessment report 2025: Cybercrime trends, critical infrastructure targeting and Operation Serengeti. International Criminal Police Organization. https://www.interpol.int/
+- Jena, J. (2025). The quantum security deadline: Building crypto-agility against Harvest Now, Decrypt Later threats. European Journal of Computer Science and Information Technology, 13(52), 35-52. https://doi.org/10.37745/ejcsit.2013/vol13n523552
+- Jhessim, E., & Santigie-Sankoh, T. (2025). Quantum computing in financial security: A risk management framework for systemically important financial institutions. World Journal of Advanced Research and Reviews, 25(1), 1963-1967. https://doi.org/10.30574/wjarr.2025.25.1.0235
+- Kuka, C., Muhyaddin, S., Teh, P. L., & Davies, L. (2026). Global roadmaps for post-quantum era in finance: Policies, timelines and a pragmatic playbook for migration. FinTech, 5(1), 16. https://doi.org/10.3390/fintech5010016
+- Linwa, A. C. B., & Lebi, J.-M. D. (2020). Survey of cryptography algorithms for Sub-Saharan countries. International Journal of Computer Science and Network Security, 17(2), 1-23.
+- Mamun, S. M. (2026). Epistemic shifts, energy demarcation and sovereign preparedness: A strategic leapfrogging framework for resource-constrained economies in the quantum era. Zenodo. https://doi.org/10.5281/zenodo.22990308
+- Mansur, M. C. (2025). A quantum-safe, interoperable and decentralized payment infrastructure for the post-classical era as a strategic framework for secure global transactions. European Scientific Journal, 21(19), 17. https://doi.org/10.19044/esj.2025.v21n19p17
+- Maruma, K. (2024). Harmonizing technology resources for intra-Africa trade: A digital transformation perspective. International Journal of Linguistics, Applied Psychology and Technology (IJLAPT), 1(6), 7-17. https://doi.org/10.69889/ijlapt.v1i06.68
+- Microsoft. (2026). Accelerating post-quantum cryptography migration to 2029 under the Secure Future Initiative. Microsoft Security. https://www.microsoft.com/en-us/security/
+- Muzenda, H., & Ndlovu, B. M. (2026). Post-quantum migration in the financial sector: A systematic review of readiness, risks and transition frameworks. Journal of Information Systems and Informatics, 8(2), 1368-1415. https://doi.org/10.63158/journalisi.v8i2.1477
+- National Institute of Standards and Technology (NIST). (2026). NIST report provides guidelines for transition to post-quantum cryptography standards (NISTIR 8547). U.S. Department of Commerce. https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography
+- National Security Agency (NSA). (2025). Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) cybersecurity advisory and transition timelines. U.S. Department of Defense. https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/
+- Ndayisabye, J. C. (2026). Securing tomorrow's secrets today: A post-quantum cryptography defense framework using CRYSTALS-Dilithium and CRYSTALS-Kyber for email security in resource-constrained institutions. Figshare. https://doi.org/10.6084/m9.figshare.32906735
+- Neza, F., Joseph, A., & Joseph, M. (2022). E-money security dilemma: Advanced cybersecurity mechanisms and legacy mobile payments in Sub-Saharan Africa. IADIS International Conference on WWW/Internet. https://doi.org/10.33965/ac_icwi2022_202208l013
+- Ngwenya, T., & Ndlovu, B. M. (2026). A systematic review of post-quantum cryptography for healthcare data protection: Performance, readiness and deployment challenges. Journal of Applied Informatics and Computing, 10(1), 134-149. https://doi.org/10.30871/jaic.v10i1.11836
+- Nwakamma, S., et al. (2026). Crypto-agile migration to hybrid post-quantum cryptography in enterprise TLS, PKI, VPN and cloud-native systems and services. Global Journal of Computer Science, 2(2), 216. https://doi.org/10.51594/gjcs.v2i2.216
+- Ott, D., & Peikert, C. (2019). Identifying research challenges in post-quantum cryptography migration and cryptographic agility. arXiv. https://arxiv.org/abs/1909.07353
+- Pasupuleti, M. K. (2026a). Post-quantum cybersecurity and cryptographic governance for AI-era digital infrastructure. NESX Press. https://doi.org/10.62311/nesx/rb3jy-978-81-688729-7-4
+- Pasupuleti, M. K. (2026b). Quantum-safe cyber-defence for financial infrastructure: A public policy evaluation framework for post-quantum cryptography and quantum communications. NESX Journal, 6(6), 130-169. https://doi.org/10.62311/nesx/rpj4-30062026
+- Quantum-Safe Ethiopia. (2025). Quantum-safe Ethiopia: A strategic blueprint for post-quantum cryptography readiness. Zenodo. https://doi.org/10.5281/zenodo.16947071
+- Samori, I., Odularu, G., Potter, L., & Palmer, X.-L. (2023). Biocybersecurity and deterrence: Hypothetical Rwandan considerations. Proceedings of the International Conference on Information Warfare and Security, 18(1), 348-354. https://doi.org/10.34190/iccws.18.1.1012
+- Taki, K. (2026). Quantum risk and the governance gap: A threat-informed prioritization framework for critical infrastructure and space systems. Figshare. https://doi.org/10.1184/r1/33941119
+- World Bank. (2026). World Development Indicators (WDI) and Global Findex Open Data API (v2): Access to electricity, internet users, secure Internet servers, mobile subscriptions, fixed broadband, GDP, population and financial account ownership. The World Bank Group. https://api.worldbank.org/v2/
