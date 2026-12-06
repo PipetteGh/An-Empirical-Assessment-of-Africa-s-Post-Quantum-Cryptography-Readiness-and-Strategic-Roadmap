@@ -1,5 +1,11 @@
 # An Empirical Assessment of Africa's Post-Quantum Cryptography Readiness and Strategic Roadmap
 
+> [!IMPORTANT]
+> **Published Research Article (DOI: [10.13140/RG.2.2.34553.10087](https://doi.org/10.13140/RG.2.2.34553.10087))**  
+> This research has been officially published. Readers, researchers and policymakers can access and cite the full published research article on **[ResearchGate](https://doi.org/10.13140/RG.2.2.34553.10087)** or **Google Scholar**.
+
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.34553.10087-blue)](https://doi.org/10.13140/RG.2.2.34553.10087)
+
 **Author:** Peter Borngreat-Mensah  
 **Role:** Computer Scientist and Cybersecurity Researcher  
 **Institution:** Department of Applied Cybersecurity, Kadir Has University - Turkiye  
@@ -140,7 +146,7 @@ An-Empirical-Assessment-of-Africa-s-Post-Quantum-Cryptography-Readiness-and-Stra
 ## Citation (APA 7th Edition)
 
 ```text
-Borngreat-Mensah, P. (2026). An empirical assessment of Africa's post-quantum cryptography readiness and strategic roadmap.
+Borngreat-Mensah, P. (2026). An empirical assessment of Africa's post-quantum cryptography readiness and strategic roadmap. ResearchGate. https://doi.org/10.13140/RG.2.2.34553.10087
 ```
 
 ---
